@@ -2,7 +2,7 @@
 
 I wanted to know how much an LLM really adds to a standard bioinformatics task. So I took about 2,700 human blood cells (the public PBMC3k dataset), named the cell types three different ways, and scored every method on the same held-out cells. There is also a small app for clicking through the results.
 
-**Live demo:** [add your Streamlit link here after deploying]
+**Live demo:** [scannotator.streamlit.app](https://scannotator.streamlit.app)
 **Stage-by-stage walkthrough:** [GUIDE.md](GUIDE.md)
 
 ## Why I built this
