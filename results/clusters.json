@@ -1,0 +1,240 @@
+[
+ {
+  "cluster": "0",
+  "n_cells": 1191,
+  "top_genes": [
+   "LDHB",
+   "RPS12",
+   "RPS25",
+   "RPS27",
+   "RPS6",
+   "RPS3",
+   "CD3D",
+   "RPS14",
+   "TPT1",
+   "RPL31",
+   "RPL3",
+   "RPL30",
+   "RPS27A",
+   "RPS15A",
+   "RPL9"
+  ],
+  "reference_majority": "CD4 T cells",
+  "reference_counts": {
+   "CD4 T cells": 1126,
+   "CD8 T cells": 63,
+   "B cells": 2
+  },
+  "marker_label": "CD4 T cells",
+  "classifier_label": "CD4 T cells",
+  "llm": {
+   "cell_type": "CD4 T cells",
+   "confidence": "medium",
+   "reasoning": "CD3D marks T cells and LDHB is high in naive and memory T cells. There is no CD8A, CCL5 or GZMK to suggest CD8 T cells, and no NK or myeloid genes. The ribosomal genes fit resting lymphocytes but add no specificity."
+  }
+ },
+ {
+  "cluster": "1",
+  "n_cells": 340,
+  "top_genes": [
+   "CD74",
+   "CD79A",
+   "HLA-DRA",
+   "CD79B",
+   "HLA-DPB1",
+   "HLA-DQA1",
+   "MS4A1",
+   "HLA-DRB1",
+   "HLA-DQB1",
+   "CD37",
+   "HLA-DPA1",
+   "HLA-DRB5",
+   "TCL1A",
+   "RPL18A",
+   "HLA-DMA"
+  ],
+  "reference_majority": "B cells",
+  "reference_counts": {
+   "B cells": 338,
+   "CD4 T cells": 2
+  },
+  "marker_label": "B cells",
+  "classifier_label": "B cells",
+  "llm": {
+   "cell_type": "B cells",
+   "confidence": "high",
+   "reasoning": "MS4A1, CD79A and CD79B are core B-cell genes, and TCL1A points to naive B cells. The strong HLA class II expression (HLA-DRA, HLA-DQA1, CD74) fits antigen-presenting B cells."
+  }
+ },
+ {
+  "cluster": "2",
+  "n_cells": 500,
+  "top_genes": [
+   "LYZ",
+   "S100A9",
+   "S100A8",
+   "TYROBP",
+   "FTL",
+   "CST3",
+   "FTH1",
+   "FCN1",
+   "S100A6",
+   "LGALS1",
+   "LGALS2",
+   "AIF1",
+   "S100A4",
+   "TYMP",
+   "LST1"
+  ],
+  "reference_majority": "CD14+ Monocytes",
+  "reference_counts": {
+   "CD14+ Monocytes": 474,
+   "FCGR3A+ Monocytes": 22,
+   "Dendritic cells": 2,
+   "Megakaryocytes": 1,
+   "CD4 T cells": 1
+  },
+  "marker_label": "CD14+ Monocytes",
+  "classifier_label": "CD14+ Monocytes",
+  "llm": {
+   "cell_type": "CD14+ Monocytes",
+   "confidence": "high",
+   "reasoning": "LYZ, S100A8 and S100A9 are the classic CD14+ monocyte signature, supported by CST3, FCN1 and TYROBP. FCGR3A is absent, which argues against the non-classical subset."
+  }
+ },
+ {
+  "cluster": "3",
+  "n_cells": 419,
+  "top_genes": [
+   "NKG7",
+   "CST7",
+   "GZMA",
+   "CTSW",
+   "B2M",
+   "CCL5",
+   "HLA-C",
+   "HLA-A",
+   "PRF1",
+   "GZMM",
+   "HLA-B",
+   "PTPRCAP",
+   "HCST",
+   "GZMB",
+   "FGFBP2"
+  ],
+  "reference_majority": "CD8 T cells",
+  "reference_counts": {
+   "CD8 T cells": 253,
+   "NK cells": 154,
+   "CD4 T cells": 11,
+   "Megakaryocytes": 1
+  },
+  "marker_label": "NK cells",
+  "classifier_label": "CD8 T cells",
+  "llm": {
+   "cell_type": "NK cells",
+   "confidence": "medium",
+   "reasoning": "NKG7, PRF1, GZMB and FGFBP2 indicate cytotoxic lymphocytes, and FGFBP2 with GZMB is typical of mature NK cells. CCL5 and GZMA also appear in CD8 T cells, and no T-cell genes like CD3D are listed, which is why this is not high confidence."
+  }
+ },
+ {
+  "cluster": "4",
+  "n_cells": 139,
+  "top_genes": [
+   "LST1",
+   "FCGR3A",
+   "FCER1G",
+   "AIF1",
+   "COTL1",
+   "IFITM2",
+   "FTH1",
+   "IFITM3",
+   "SAT1",
+   "SERPINA1",
+   "PSAP",
+   "RP11-290F20.3",
+   "S100A11",
+   "CTSS",
+   "FTL"
+  ],
+  "reference_majority": "FCGR3A+ Monocytes",
+  "reference_counts": {
+   "FCGR3A+ Monocytes": 128,
+   "CD14+ Monocytes": 6,
+   "CD4 T cells": 4,
+   "B cells": 1
+  },
+  "marker_label": "FCGR3A+ Monocytes",
+  "classifier_label": "FCGR3A+ Monocytes",
+  "llm": {
+   "cell_type": "FCGR3A+ Monocytes",
+   "confidence": "high",
+   "reasoning": "FCGR3A (CD16) is the defining gene, with LST1, AIF1, FCER1G and COTL1 typical of non-classical monocytes. Classical monocyte markers (LYZ, S100A8, S100A9) are not among the top genes."
+  }
+ },
+ {
+  "cluster": "5",
+  "n_cells": 36,
+  "top_genes": [
+   "HLA-DPA1",
+   "HLA-DPB1",
+   "HLA-DRA",
+   "HLA-DRB1",
+   "CD74",
+   "HLA-DQA1",
+   "CST3",
+   "FCER1A",
+   "HLA-DRB5",
+   "HLA-DMA",
+   "HLA-DQB1",
+   "HLA-DQA2",
+   "LSP1",
+   "LYZ",
+   "CLEC10A"
+  ],
+  "reference_majority": "Dendritic cells",
+  "reference_counts": {
+   "Dendritic cells": 35,
+   "B cells": 1
+  },
+  "marker_label": "Dendritic cells",
+  "classifier_label": "Dendritic cells",
+  "llm": {
+   "cell_type": "Dendritic cells",
+   "confidence": "high",
+   "reasoning": "FCER1A and CLEC10A are specific to dendritic cells, alongside very high HLA class II genes (HLA-DPA1, HLA-DQA1, HLA-DQA2) and CST3. B-cell genes like MS4A1 and CD79A are absent."
+  }
+ },
+ {
+  "cluster": "6",
+  "n_cells": 13,
+  "top_genes": [
+   "PF4",
+   "SDPR",
+   "GNG11",
+   "PPBP",
+   "NRGN",
+   "SPARC",
+   "GPX1",
+   "TPM4",
+   "RGS18",
+   "CALM3",
+   "RGS10",
+   "TAGLN2",
+   "MYL6",
+   "OAZ1",
+   "GP9"
+  ],
+  "reference_majority": "Megakaryocytes",
+  "reference_counts": {
+   "Megakaryocytes": 13
+  },
+  "marker_label": "Megakaryocytes",
+  "classifier_label": "Megakaryocytes",
+  "llm": {
+   "cell_type": "Megakaryocytes",
+   "confidence": "high",
+   "reasoning": "PF4, PPBP, GNG11, GP9 and NRGN are platelet and megakaryocyte genes, and no immune lineage genes are present. In PBMC data this cluster is typically platelets or megakaryocyte-like cells."
+  }
+ }
+]

@@ -1,0 +1,94 @@
+Paste each prompt into a chat with Claude, then save the answers as JSON in
+results_res09\llm_annotations.json in this form:
+{"0": {"cell_type": "...", "confidence": "high", "reasoning": "..."}, "1": {...}}
+======================================================================
+
+### CLUSTER 0
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 0 top genes: LDHB, RPS12, RPS25, RPS27, RPS3, RPS6, CD3D, RPS14, TPT1, RPL31, RPL3, RPL30, EEF1A1, RPL9, RPLP2
+
+### CLUSTER 1
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 1 top genes: GAPDH, P4HB, ACTG1, ATP5A1, CD99, GZMK, ARHGDIB, PSMA4, MCRS1, SF3B14, CD3D, SUB1, HDAC1, COX7A2, HINT1
+
+### CLUSTER 2
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 2 top genes: MALAT1, RPL27A, RPL32, RPL13, RPS12, RPS27, RPS29, RPS15A, RPS25, RPS18, RPS27A, RPS28, RPL30, RPS3, RPS15
+
+### CLUSTER 3
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 3 top genes: CD74, CD79A, HLA-DRA, CD79B, HLA-DPB1, HLA-DQA1, MS4A1, HLA-DRB1, HLA-DQB1, CD37, HLA-DPA1, HLA-DRB5, TCL1A, RPL18A, LINC00926
+
+### CLUSTER 4
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 4 top genes: LST1, COTL1, AIF1, FCER1G, FTH1, IFITM3, SAT1, PSAP, S100A11, FTL, CTSS, SERPINA1, CD68, CST3, OAZ1
+
+### CLUSTER 5
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 5 top genes: NKG7, CST7, GZMA, CTSW, B2M, CCL5, HLA-C, HLA-A, PRF1, GZMM, PTPRCAP, HLA-B, HCST, GZMB, FGFBP2
+
+### CLUSTER 6
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 6 top genes: S100A9, LYZ, S100A8, TYROBP, FTL, CST3, S100A6, FCN1, FTH1, LGALS1, LGALS2, S100A4, GSTP1, GPX1, OAZ1
+
+### CLUSTER 7
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 7 top genes: HLA-DPA1, HLA-DPB1, HLA-DRA, HLA-DRB1, CD74, HLA-DQA1, CST3, FCER1A, HLA-DRB5, HLA-DMA, HLA-DQB1, HLA-DQA2, LSP1, LYZ, CLEC10A
+
+### CLUSTER 8
+
+Tissue: human peripheral blood mononuclear cells (PBMC).
+Below are the top differentially expressed genes (most specific first) for ONE cluster of cells.
+Choose the single best matching cell type from this list: CD4 T cells, CD8 T cells, NK cells, B cells, CD14+ Monocytes, FCGR3A+ Monocytes, Dendritic cells, Megakaryocytes, Unknown.
+Answer "Unknown" if the genes do not clearly support any listed type.
+Respond with JSON only, in exactly this form: {"cell_type": "...", "confidence": "high|medium|low", "reasoning": "one or two sentences citing specific genes"}
+
+Cluster 8 top genes: PF4, SDPR, GNG11, PPBP, NRGN, SPARC, GPX1, TPM4, RGS18, CALM3, RGS10, TAGLN2, MYL6, OAZ1, GP9

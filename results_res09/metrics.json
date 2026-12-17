@@ -1,0 +1,657 @@
+{
+ "qc": {
+  "cells_raw": 2700,
+  "genes_raw": 32738,
+  "cells_removed_by_qc": 62,
+  "cells_final": 2638,
+  "genes_after_filter": 13714,
+  "n_hvg": 1838,
+  "n_clusters": 9,
+  "resolution": 0.9
+ },
+ "methods": {
+  "marker_cluster": {
+   "n": 792,
+   "accuracy": 0.8446969696969697,
+   "macro_f1": 0.773930475736652,
+   "ari": 0.8467315836702367,
+   "per_class_f1": {
+    "B cells": 0.9903846153846154,
+    "CD14+ Monocytes": 0.9390681003584229,
+    "CD4 T cells": 0.9581529581529582,
+    "CD8 T cells": 0.0,
+    "Dendritic cells": 0.9523809523809523,
+    "FCGR3A+ Monocytes": 0.8316831683168316,
+    "Megakaryocytes": 1.0,
+    "NK cells": 0.519774011299435
+   },
+   "labels": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "CD8 T cells",
+    "Dendritic cells",
+    "FCGR3A+ Monocytes",
+    "Megakaryocytes",
+    "NK cells"
+   ],
+   "confusion": [
+    [
+     103,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     131,
+     0,
+     0,
+     0,
+     13,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     332,
+     0,
+     0,
+     1,
+     0,
+     8
+    ],
+    [
+     0,
+     0,
+     18,
+     0,
+     0,
+     0,
+     0,
+     77
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     0,
+     42,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     46
+    ]
+   ]
+  },
+  "marker_cell": {
+   "n": 792,
+   "accuracy": 0.8863636363636364,
+   "macro_f1": 0.8030811645226806,
+   "ari": 0.7969826687883789,
+   "per_class_f1": {
+    "B cells": 0.9903846153846154,
+    "CD14+ Monocytes": 0.9722222222222222,
+    "CD4 T cells": 0.9198184568835098,
+    "CD8 T cells": 0.6272189349112426,
+    "Dendritic cells": 0.6923076923076923,
+    "FCGR3A+ Monocytes": 0.9130434782608695,
+    "Megakaryocytes": 0.5555555555555556,
+    "NK cells": 0.7540983606557377
+   },
+   "labels": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "CD8 T cells",
+    "Dendritic cells",
+    "FCGR3A+ Monocytes",
+    "Megakaryocytes",
+    "NK cells"
+   ],
+   "confusion": [
+    [
+     103,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     140,
+     0,
+     0,
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     304,
+     21,
+     4,
+     2,
+     8,
+     2
+    ],
+    [
+     0,
+     0,
+     14,
+     53,
+     0,
+     0,
+     0,
+     28
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     1,
+     42,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     46
+    ]
+   ]
+  },
+  "clf_cell": {
+   "n": 792,
+   "accuracy": 0.9608585858585859,
+   "macro_f1": 0.9441576906117536,
+   "ari": 0.911584307710049,
+   "per_class_f1": {
+    "B cells": 0.9951690821256038,
+    "CD14+ Monocytes": 0.9862068965517241,
+    "CD4 T cells": 0.9666182873730044,
+    "CD8 T cells": 0.8709677419354839,
+    "Dendritic cells": 0.8,
+    "FCGR3A+ Monocytes": 0.9777777777777777,
+    "Megakaryocytes": 1.0,
+    "NK cells": 0.9565217391304348
+   },
+   "labels": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "CD8 T cells",
+    "Dendritic cells",
+    "FCGR3A+ Monocytes",
+    "Megakaryocytes",
+    "NK cells"
+   ],
+   "confusion": [
+    [
+     103,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     143,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     333,
+     8,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     12,
+     81,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     44,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     44
+    ]
+   ]
+  },
+  "clf_cluster": {
+   "n": 792,
+   "accuracy": 0.8825757575757576,
+   "macro_f1": 0.7935722915251315,
+   "ari": 0.8430954116696584,
+   "per_class_f1": {
+    "B cells": 0.9903846153846154,
+    "CD14+ Monocytes": 0.9390681003584229,
+    "CD4 T cells": 0.9566473988439307,
+    "CD8 T cells": 0.6784140969162996,
+    "Dendritic cells": 0.9523809523809523,
+    "FCGR3A+ Monocytes": 0.8316831683168316,
+    "Megakaryocytes": 1.0,
+    "NK cells": 0.0
+   },
+   "labels": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "CD8 T cells",
+    "Dendritic cells",
+    "FCGR3A+ Monocytes",
+    "Megakaryocytes",
+    "NK cells"
+   ],
+   "confusion": [
+    [
+     103,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     131,
+     0,
+     0,
+     0,
+     13,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     331,
+     9,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     18,
+     77,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     0,
+     42,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     46,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "llm_cluster": {
+   "n": 792,
+   "accuracy": 0.8169191919191919,
+   "macro_f1": 0.7700059000631974,
+   "ari": 0.7920173137877571,
+   "per_class_f1": {
+    "B cells": 0.9903846153846154,
+    "CD14+ Monocytes": 0.9390681003584229,
+    "CD4 T cells": 0.9267563527653214,
+    "CD8 T cells": 0.0,
+    "Dendritic cells": 0.9523809523809523,
+    "FCGR3A+ Monocytes": 0.8316831683168316,
+    "Megakaryocytes": 1.0,
+    "NK cells": 0.519774011299435
+   },
+   "labels": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "CD8 T cells",
+    "Dendritic cells",
+    "FCGR3A+ Monocytes",
+    "Megakaryocytes",
+    "NK cells",
+    "Unknown"
+   ],
+   "confusion": [
+    [
+     103,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     131,
+     0,
+     0,
+     0,
+     13,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     310,
+     1,
+     0,
+     1,
+     0,
+     8,
+     21
+    ],
+    [
+     0,
+     0,
+     16,
+     0,
+     0,
+     0,
+     0,
+     77,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     0,
+     0,
+     42,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     46,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "classifier_top_genes": {
+  "B cells": [
+   "CD79A",
+   "MS4A1",
+   "CD79B",
+   "HLA-DQB1",
+   "HLA-DQA1",
+   "LINC00926",
+   "TCL1A",
+   "HLA-DPB1"
+  ],
+  "CD14+ Monocytes": [
+   "S100A8",
+   "LGALS2",
+   "MS4A6A",
+   "FCN1",
+   "GSTP1",
+   "CDA",
+   "GPX1",
+   "ASGR1"
+  ],
+  "CD4 T cells": [
+   "LTB",
+   "MAL",
+   "IL32",
+   "TNFRSF4",
+   "FYB",
+   "AQP3",
+   "HINT1",
+   "TRABD2A"
+  ],
+  "CD8 T cells": [
+   "CCL5",
+   "GZMK",
+   "NKG7",
+   "CST7",
+   "LYAR",
+   "KLRG1",
+   "GZMH",
+   "GZMA"
+  ],
+  "Dendritic cells": [
+   "FCER1A",
+   "CLEC10A",
+   "SERPINF1",
+   "ENHO",
+   "CD1C",
+   "HLA-DQA1",
+   "GSN",
+   "IL1B"
+  ],
+  "FCGR3A+ Monocytes": [
+   "FCGR3A",
+   "IFITM3",
+   "C5AR1",
+   "LST1",
+   "FCER1G",
+   "AIF1",
+   "IFI30",
+   "TNFRSF1B"
+  ],
+  "Megakaryocytes": [
+   "PPBP",
+   "PF4",
+   "MYL9",
+   "TMEM40",
+   "TSPAN33",
+   "AP001189.4",
+   "GP9",
+   "SDPR"
+  ],
+  "NK cells": [
+   "GNLY",
+   "GZMB",
+   "FGFBP2",
+   "XCL2",
+   "PRF1",
+   "SPON2",
+   "CLIC3",
+   "AKR1C3"
+  ]
+ },
+ "test_size": 0.3
+}

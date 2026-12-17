@@ -1,0 +1,5 @@
+# App only (this is what Streamlit Community Cloud / Hugging Face Spaces installs)
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
